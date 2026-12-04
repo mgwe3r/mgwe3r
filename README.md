@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 I am a beginner Fullstack Developer (Django Framework)
 -------------------------------------------------------
 
-I've been learning Python for 2 years and the Django framework for about six months.
+I've been learning Python for 3 years and the Django framework for about six months.
 
 * 🌍  I'm based in Donetsk, Russia
 * 🧠  I'm currently learning Django and Swift
