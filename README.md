@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Nikita
 ===============================================================================================================================
 
-I am a beginner Django Developer and Frontend Developer
+I am a beginner Fullstack Developer (Django Framework)
 -------------------------------------------------------
 
 I've been learning Python for 2 years and the Django framework for about six months.
